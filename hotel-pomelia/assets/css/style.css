@@ -1,0 +1,541 @@
+:root {
+  color-scheme: light;
+  --forest: #263d34;
+  --forest-light: #52695d;
+  --cream: #f5f2e9;
+  --paper: #fffdf8;
+  --sand: #e8dfcd;
+  --terracotta: #a7644d;
+  --muted: #6f746d;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background-color: var(--paper);
+  color: var(--forest);
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+a {
+  color: inherit;
+}
+
+.site-header {
+  position: relative;
+  z-index: 1;
+  background-color: var(--paper);
+}
+
+.header-content {
+  display: flex;
+  width: min(100% - 64px, 1200px);
+  min-height: 92px;
+  margin: 0 auto;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.brand img {
+  width: 48px;
+  height: 48px;
+}
+
+.brand span {
+  display: grid;
+  line-height: 1.1;
+}
+
+.brand small {
+  color: var(--terracotta);
+  font-size: 0.65rem;
+  letter-spacing: 0.2em;
+}
+
+.brand strong,
+.footer-brand {
+  font-family: Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 500;
+}
+
+.header-content nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+}
+
+.header-content nav a {
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.header-content nav a:hover,
+.header-content nav a:focus-visible {
+  color: var(--terracotta);
+}
+
+.header-content nav .nav-cta {
+  padding: 11px 18px;
+  border: 1px solid var(--forest);
+  border-radius: 2px;
+}
+
+.hero {
+  display: grid;
+  width: min(100% - 64px, 1200px);
+  min-height: 590px;
+  margin: 0 auto;
+  align-items: center;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 56px;
+}
+
+.hero-copy {
+  padding: 48px 0;
+}
+
+.eyebrow,
+.section-label {
+  margin: 0 0 16px;
+  color: var(--terracotta);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.hero h1,
+.section h2,
+.stay h2 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-weight: 400;
+  line-height: 1.12;
+}
+
+.hero h1 {
+  max-width: 520px;
+  font-size: clamp(2.8rem, 5vw, 4.5rem);
+  letter-spacing: -0.045em;
+}
+
+.hero-description {
+  max-width: 480px;
+  margin: 24px 0;
+  color: var(--muted);
+  font-size: 1.05rem;
+}
+
+.button {
+  display: inline-flex;
+  padding: 13px 20px;
+  align-items: center;
+  gap: 20px;
+  background-color: var(--forest);
+  color: var(--paper);
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.button:hover,
+.button:focus-visible {
+  background-color: var(--terracotta);
+}
+
+.benefit-note {
+  margin: 28px 0 0;
+  color: var(--forest-light);
+  font-size: 0.8rem;
+}
+
+.hero-image,
+.food-image {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 18px;
+  background-color: var(--sand);
+}
+
+.hero-image {
+  height: 500px;
+}
+
+.hero-image img,
+.food-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-image img {
+  object-position: center;
+}
+
+figcaption {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  padding: 4px 8px;
+  background-color: rgb(255 253 248 / 88%);
+  color: var(--forest);
+  font-size: 0.7rem;
+}
+
+.section {
+  width: min(100% - 64px, 1200px);
+  margin: 0 auto;
+}
+
+.story {
+  display: grid;
+  padding: 104px 8%;
+  align-items: start;
+  grid-template-columns: 0.7fr 1.3fr;
+  gap: 48px;
+  border-top: 1px solid var(--sand);
+}
+
+.section-label {
+  padding-top: 9px;
+}
+
+.story h2 {
+  max-width: 680px;
+  font-size: clamp(2rem, 3.4vw, 3rem);
+}
+
+.story-content p {
+  max-width: 700px;
+  margin: 20px 0 0;
+  color: var(--muted);
+}
+
+.commitment {
+  padding: 88px 8%;
+  background-color: var(--cream);
+}
+
+.section-heading {
+  max-width: 650px;
+  margin-bottom: 40px;
+}
+
+.section h2,
+.stay h2 {
+  font-size: clamp(2rem, 3.5vw, 3.2rem);
+}
+
+.commitment-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.commitment-card {
+  min-height: 245px;
+  padding: 28px;
+  background-color: var(--paper);
+}
+
+.card-number {
+  color: var(--terracotta);
+  font-family: Georgia, serif;
+  font-size: 1.1rem;
+}
+
+.commitment-card h3,
+.experience-list h3 {
+  margin: 18px 0 8px;
+  font-family: Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 400;
+}
+
+.commitment-card p,
+.experience-list p,
+.experiences-heading > p,
+.stay-content > p:not(.eyebrow) {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.experiences {
+  padding-top: 112px;
+  padding-bottom: 112px;
+}
+
+.experiences-heading {
+  display: flex;
+  margin-bottom: 40px;
+  align-items: end;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.experiences-heading h2 {
+  max-width: 650px;
+}
+
+.experiences-heading > p {
+  max-width: 330px;
+}
+
+.experiences-layout {
+  display: grid;
+  align-items: stretch;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 48px;
+}
+
+.food-image {
+  min-height: 480px;
+}
+
+.experience-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  column-gap: 32px;
+}
+
+.experience-list article {
+  padding: 14px 0 24px;
+  border-top: 1px solid var(--sand);
+}
+
+.experience-list h3 {
+  margin-top: 8px;
+}
+
+.stay {
+  display: flex;
+  padding: 76px max(8%, calc((100% - 1000px) / 2));
+  align-items: center;
+  justify-content: space-between;
+  gap: 56px;
+  background-color: var(--forest);
+  color: var(--paper);
+}
+
+.stay .eyebrow {
+  color: #d3b88a;
+}
+
+.stay-content {
+  max-width: 620px;
+}
+
+.stay-content > p:not(.eyebrow) {
+  margin-top: 18px;
+  color: #e0e5df;
+}
+
+.stay-options {
+  display: grid;
+  min-width: 220px;
+  margin: 0;
+  padding: 0;
+  gap: 10px;
+  list-style: none;
+}
+
+.stay-options li {
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgb(255 253 248 / 30%);
+}
+
+.site-footer {
+  display: grid;
+  width: min(100% - 64px, 1200px);
+  min-height: 150px;
+  margin: 0 auto;
+  align-items: center;
+  grid-template-columns: 1fr 1.5fr 1fr auto;
+  gap: 24px;
+}
+
+.footer-brand {
+  text-decoration: none;
+}
+
+.site-footer p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.social-links {
+  display: flex;
+  gap: 18px;
+}
+
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 0.85rem;
+  text-decoration: none;
+}
+
+.social-links a:hover,
+.social-links a:focus-visible {
+  color: var(--terracotta);
+}
+
+.social-links img {
+  display: block;
+  width: 20px;
+  height: 20px;
+}
+
+.site-footer > small {
+  color: var(--muted);
+  font-size: 0.7rem;
+}
+
+@media (max-width: 900px) {
+  .header-content,
+  .hero,
+  .section,
+  .site-footer {
+    width: min(100% - 40px, 720px);
+  }
+
+  .header-content {
+    min-height: 78px;
+  }
+
+  .header-content nav {
+    gap: 16px;
+  }
+
+  .hero {
+    min-height: auto;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+  }
+
+  .hero-image {
+    height: 420px;
+  }
+
+  .story,
+  .commitment {
+    padding-right: 5%;
+    padding-left: 5%;
+  }
+
+  .experiences-layout {
+    gap: 28px;
+  }
+
+  .site-footer {
+    grid-template-columns: 1fr 1.5fr;
+    padding: 28px 0;
+  }
+}
+
+@media (max-width: 640px) {
+  .header-content {
+    width: min(100% - 32px, 520px);
+    padding: 14px 0;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .header-content nav {
+    width: 100%;
+    flex-wrap: wrap;
+    gap: 12px 18px;
+  }
+
+  .header-content nav .nav-cta {
+    padding: 7px 12px;
+  }
+
+  .hero,
+  .section,
+  .site-footer {
+    width: min(100% - 32px, 520px);
+  }
+
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 10px;
+  }
+
+  .hero-copy {
+    padding: 48px 0 24px;
+  }
+
+  .hero-image {
+    height: 340px;
+  }
+
+  .story {
+    padding: 64px 0;
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .commitment {
+    width: 100%;
+    padding: 64px 16px;
+  }
+
+  .commitment-grid,
+  .experiences-layout,
+  .experience-list {
+    grid-template-columns: 1fr;
+  }
+
+  .commitment-card {
+    min-height: auto;
+  }
+
+  .experiences {
+    padding-top: 72px;
+    padding-bottom: 72px;
+  }
+
+  .experiences-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .food-image {
+    min-height: 320px;
+  }
+
+  .stay {
+    padding: 64px 24px;
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 32px;
+  }
+
+  .site-footer {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
